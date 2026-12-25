@@ -8,7 +8,7 @@ interface FilterSheetProps {
   setSearch: (value: string) => void;
   handleSearch: () => void;
   price: number[];
-  categoryList: any[]; // type this properly based on your category shape
+  categoryList: any[];
   isCategoriesLoading: boolean;
   categories: string[];
   handleCheckboxChange: (categoryId: string) => void;

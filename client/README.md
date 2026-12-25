@@ -40,11 +40,11 @@ A full-stack e-commerce platform where users can browse products, make secure pa
 
 ## 🚀 Deployments
 
-| Layer    | Service       | URL                                                                        |
-| :------- | :------------ | :------------------------------------------------------------------------- |
-| Frontend | Vercel        | [zylux-pink.vercel.app](https://zylux-pink.vercel.app)                     |
-| Backend  | Railway       | [zylux-production.up.railway.app](https://zylux-production.up.railway.app) |
-| Database | MongoDB Atlas | Cloud hosted                                                               |
+| Layer    | Service       | URL                                                    |
+| :------- | :------------ | :----------------------------------------------------- |
+| Frontend | Vercel        | [zylux-pink.vercel.app](https://zylux-pink.vercel.app) |
+| Backend  | Bonto         | [zylux.bonto.run](https://zylux.bonto.run)             |
+| Database | MongoDB Atlas | Cloud hosted                                           |
 
 ## 📁 Project Structure
 

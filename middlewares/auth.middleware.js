@@ -23,9 +23,9 @@ module.exports = async (req, res, next) => {
 		id: decodedData._id,
 	});
 
-	user.password = undefined;
-
 	if (!user) return UsersErrors.userNotFoundErr({ res });
+
+	user.password = undefined;
 
 	req.user = user;
 
